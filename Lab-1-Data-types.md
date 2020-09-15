@@ -1,0 +1,1 @@
+In this lab I defined the different types of base number systems as well as explored device manager
